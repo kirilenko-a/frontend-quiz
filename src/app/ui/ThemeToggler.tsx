@@ -17,8 +17,8 @@ export default function ThemeToggler() {
         src={"/assets/images/icon-sun-dark.svg"}
         alt=""
         loading="eager"
-        width={14}
-        height={14}
+        width={16}
+        height={16}
       ></Image>
       <button
         type="button"
@@ -35,8 +35,8 @@ export default function ThemeToggler() {
       <Image
         src={"/assets/images/icon-moon-dark.svg"}
         alt=""
-        width={14}
-        height={14}
+        width={16}
+        height={16}
       ></Image>
     </div>
   );

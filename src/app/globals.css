@@ -20,3 +20,9 @@
   --color-orange-50: #fff5ed;
   --color-red-500: #ee5454;
 }
+
+@utility preset-4-mobile {
+  font-size: 1.125rem;
+  line-height: 100%;
+  font-weight: 500;
+}

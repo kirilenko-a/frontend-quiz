@@ -4,9 +4,13 @@ import Option from "@/app/ui/Option";
 export default function OptionsList() {
   return (
     <ul className="flex flex-col gap-4">
-      {data.quizzes.map((subject) => (
-        <li key={subject.title}>
-          <Option title={subject.title} icon={subject.icon} href="/html" />
+      {data.quizzes.map(({ title, icon }) => (
+        <li key={title}>
+          <Option
+            title={title}
+            icon={icon}
+            href={`/quiz/${title.toLowerCase()}`}
+          />
         </li>
       ))}
     </ul>

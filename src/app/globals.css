@@ -21,8 +21,26 @@
   --color-red-500: #ee5454;
 }
 
+@utility preset-2-medium-mobile {
+  font-size: 2.5rem;
+  line-height: 100%;
+  font-weight: 500;
+}
+
+@utility preset-2-light-mobile {
+  font-size: 2.5rem;
+  line-height: 100%;
+  font-weight: 300;
+}
+
 @utility preset-4-mobile {
   font-size: 1.125rem;
   line-height: 100%;
   font-weight: 500;
+}
+
+@utility preset-5-mobile {
+  font-size: 0.875rem;
+  line-height: 150%;
+  font-style: italic;
 }

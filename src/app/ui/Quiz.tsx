@@ -1,6 +1,5 @@
 import data from "@/app/lib/data.json";
 import QuizContent from "./QuizContent";
-import ProgressBar from "./ProgressBar";
 
 export interface QuizProps {
   params: Promise<{ subject: string }>;

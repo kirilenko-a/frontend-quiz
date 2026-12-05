@@ -1,14 +1,14 @@
 import "./globals.css";
 import { rubik } from "./ui/fonts";
-import Header from "./ui/Header";
+import HeaderWrapper from "./ui/HeaderWraper";
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en" className="h-full ">
+    <html lang="en" className="h-full">
       <body
-        className={`${rubik.className} min-h-full flex flex-col px-6 antialiased bg-grey-50 bg-[url('/assets/images/pattern-background-mobile-light.svg')] bg-no-repeat bg-contain`}
+        className={`${rubik.className} flex min-h-full flex-col bg-grey-50 bg-[url('/assets/images/pattern-background-mobile-light.svg')] bg-contain bg-no-repeat px-6 antialiased`}
       >
-        <Header />
+        <HeaderWrapper />
         {children}
       </body>
     </html>

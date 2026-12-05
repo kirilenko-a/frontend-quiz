@@ -1,5 +1,6 @@
 import data from "@/app/lib/data.json";
 import QuizContent from "./QuizContent";
+import ProgressBar from "./ProgressBar";
 
 export interface QuizProps {
   params: Promise<{ subject: string }>;
@@ -17,7 +18,7 @@ export async function Quiz({ params }: QuizProps) {
   }
 
   return (
-    <div className="pt-8">
+    <div className="mt-8">
       <QuizContent questions={questions} />
     </div>
   );

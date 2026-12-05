@@ -19,6 +19,18 @@
   --color-orange-400: #ff7e35;
   --color-orange-50: #fff5ed;
   --color-red-500: #ee5454;
+
+  --animate-shimmer: shimmer 2s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    translate: -100% 0;
+  }
+
+  100% {
+    translate: 100% 0;
+  }
 }
 
 @utility preset-2-medium-mobile {

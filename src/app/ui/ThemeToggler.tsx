@@ -23,7 +23,7 @@ export default function ThemeToggler() {
       <button
         type="button"
         className={clsx(
-          "w-8 h-5 bg-purple-600 rounded-4xl p-1 cursor-pointer flex",
+          "flex h-5 w-8 cursor-pointer rounded-4xl bg-purple-600 p-1",
           isDarkMode && "justify-end",
         )}
         aria-pressed={isDarkMode}

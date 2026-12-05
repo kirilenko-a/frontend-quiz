@@ -33,6 +33,30 @@
   }
 }
 
+@utility progress-bar {
+  appearance: none;
+  width: 100%;
+  height: 1rem;
+  padding: 0.25rem;
+  border: none;
+  border-radius: 6.5rem;
+  background-color: var(--color-white);
+
+  &::-webkit-progress-bar {
+    background-color: transparent;
+  }
+
+  &::-webkit-progress-value {
+    border-radius: 6.5rem;
+    background-color: var(--color-purple-600);
+  }
+
+  &::-moz-progress-bar {
+    border-radius: 6.5rem;
+    background-color: var(--color-purple-600);
+  }
+}
+
 @utility preset-2-medium-mobile {
   font-size: 2.5rem;
   line-height: 100%;

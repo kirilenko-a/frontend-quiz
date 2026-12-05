@@ -45,6 +45,12 @@
   font-weight: 300;
 }
 
+@utility preset-3-mobile {
+  font-size: 1.25rem;
+  line-height: 120%;
+  font-weight: 500;
+}
+
 @utility preset-4-mobile {
   font-size: 1.125rem;
   line-height: 100%;

@@ -1,6 +1,6 @@
 import "./globals.css";
 import { rubik } from "./ui/fonts";
-import HeaderWrapper from "@/app/ui/components/HeaderWraper";
+import HeaderWrapper from "@/app/ui/components/HeaderWrapper";
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (

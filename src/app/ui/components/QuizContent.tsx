@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import QuestionInfo from "./QuestionInfo";
-import { type Question } from "../lib/definitions";
+import { type Question } from "@/app/lib/definitions";
 import ProgressBar from "./ProgressBar";
 
 interface QuizContentProps {

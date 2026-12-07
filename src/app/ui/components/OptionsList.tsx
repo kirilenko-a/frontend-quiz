@@ -1,5 +1,5 @@
 import data from "@/app/lib/data.json";
-import Option from "@/app/ui/Option";
+import Option from "@/app/ui/components/Option";
 
 export default function OptionsList() {
   return (

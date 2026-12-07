@@ -1,5 +1,6 @@
 import data from "@/app/lib/data.json";
 import QuizContent from "./QuizContent";
+import { notFound } from "next/navigation";
 
 export interface QuizProps {
   params: Promise<{ subject: string }>;
@@ -13,7 +14,7 @@ export async function Quiz({ params }: QuizProps) {
   )?.questions;
 
   if (!questions) {
-    return null;
+    notFound();
   }
 
   return (

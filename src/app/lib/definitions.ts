@@ -1,5 +1,5 @@
 export type Quizzes = {
-  subject: Subject[];
+  quizzes: Subject[];
 };
 
 export type Subject = {

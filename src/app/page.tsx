@@ -1,5 +1,5 @@
-import OptionsList from "./ui/OptionsList";
-import Welcome from "./ui/Welcome";
+import OptionsList from "@/app/ui/components/OptionsList";
+import Welcome from "@/app/ui/components/Welcome";
 
 export default function Home() {
   return (

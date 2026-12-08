@@ -12,6 +12,11 @@ interface QuizContentProps {
 
 export default function QuizContent({ questions }: QuizContentProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
+
+  const handleAnswerSelect = (answer: string) => {
+    setSelectedAnswer(answer);
+  };
 
   const options = questions[currentIndex].options;
 
@@ -26,7 +31,11 @@ export default function QuizContent({ questions }: QuizContentProps) {
         <ProgressBar max={questions.length} value={currentIndex + 1} />
       </div>
 
-      <AnswersList options={options} />
+      <AnswersList
+        options={options}
+        onAnswerSelect={handleAnswerSelect}
+        selectedAnswer={selectedAnswer}
+      />
     </main>
   );
 }

@@ -2,15 +2,27 @@ import Answer from "./Answer";
 
 interface AnswersListProps {
   options: string[];
+  onAnswerSelect: (answer: string) => void;
+  selectedAnswer: string | null;
 }
 
-export default function AnswersList({ options }: AnswersListProps) {
+export default function AnswersList({
+  options,
+  onAnswerSelect,
+  selectedAnswer,
+}: AnswersListProps) {
   const labels = ["A", "B", "C", "D"];
 
   return (
     <div className="flex flex-col gap-4">
       {options.map((answer, index) => (
-        <Answer key={answer} answer={answer} label={labels[index]} />
+        <Answer
+          key={answer}
+          answer={answer}
+          label={labels[index]}
+          onAnswerSelect={onAnswerSelect}
+          isSelected={answer === selectedAnswer}
+        />
       ))}
     </div>
   );

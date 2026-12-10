@@ -14,14 +14,30 @@ interface QuizContentProps {
 export default function QuizContent({ questions }: QuizContentProps) {
   const [currentIndex, setCurrentIndex] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
+  const [isSubmitted, setIsSubmitted] = useState(false);
+
+  const options = questions[currentIndex].options;
+  const isDisabled = selectedAnswer === null;
+  const rightAnswer = questions[currentIndex].answer;
+  const isAnswerCorrect = selectedAnswer === rightAnswer;
 
   const handleAnswerSelect = (answer: string) => {
     setSelectedAnswer(answer);
   };
 
-  const options = questions[currentIndex].options;
+  const handleNextQuestion = () => {
+    setIsSubmitted(false);
 
-  const isDisabled = selectedAnswer === null;
+    if (currentIndex < questions.length - 1) {
+      setCurrentIndex((prev) => prev + 1);
+    }
+
+    setSelectedAnswer(null);
+  };
+
+  const handleSubmitAnswer = () => {
+    setIsSubmitted(true);
+  };
 
   return (
     <main className="flex flex-col gap-10">
@@ -39,9 +55,15 @@ export default function QuizContent({ questions }: QuizContentProps) {
           options={options}
           onAnswerSelect={handleAnswerSelect}
           selectedAnswer={selectedAnswer}
+          isCorrect={isAnswerCorrect}
+          isSubmitted={isSubmitted}
         />
 
-        <SubmitButton label="Submit Answer" disabled={isDisabled} />
+        <SubmitButton
+          label={isSubmitted ? "Next question" : "Submit answer"}
+          disabled={isDisabled}
+          onSubmit={isSubmitted ? handleNextQuestion : handleSubmitAnswer}
+        />
       </div>
     </main>
   );

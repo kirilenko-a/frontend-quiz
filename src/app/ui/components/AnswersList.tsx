@@ -4,12 +4,16 @@ interface AnswersListProps {
   options: string[];
   onAnswerSelect: (answer: string) => void;
   selectedAnswer: string | null;
+  isCorrect: boolean;
+  isSubmitted: boolean;
 }
 
 export default function AnswersList({
   options,
   onAnswerSelect,
   selectedAnswer,
+  isCorrect,
+  isSubmitted,
 }: AnswersListProps) {
   const labels = ["A", "B", "C", "D"];
 
@@ -22,6 +26,8 @@ export default function AnswersList({
           label={labels[index]}
           onAnswerSelect={onAnswerSelect}
           isSelected={answer === selectedAnswer}
+          isCorrect={isCorrect}
+          isSubmitted={isSubmitted}
         />
       ))}
     </div>
